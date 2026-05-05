@@ -11,24 +11,24 @@ const navItems = [
 
 const profileItems = [
   {
-    title: "Model quality & evaluation",
+    title: "Reinforcement learning for LLMs",
     description:
-      "Experience with benchmarking, reproducible evaluation workflows, classification performance analysis, and systematic comparison of learning methods.",
+      "Current work focuses on using reinforcement learning, verifiable reward signals, QA-based evaluation, and multi-hop reasoning tasks to improve long-context LLM behavior.",
   },
   {
-    title: "LLMs & grounded reasoning",
+    title: "Reasoning, agents & long trajectories",
     description:
-      "Current work with Swiss AI involves long-context reasoning, QA-based evaluation, verifiable reward signals, and multi-hop reasoning tasks.",
+      "Interested in methods that help models reason over long contexts, revise outputs, learn from structured feedback, and handle complex multi-step tasks.",
   },
   {
-    title: "Retrieval, ranking & classification interest",
+    title: "Experiment-driven research",
     description:
-      "Strong ML/statistics foundation with projects involving NLP, classifiers, robustness, feature selection, dimensionality reduction, and model behavior analysis.",
+      "Experience building reproducible ML pipelines, evaluating model behavior, comparing learning methods, and analyzing results across high-dimensional datasets.",
   },
   {
-    title: "Production-minded engineering",
+    title: "Strong engineering foundation",
     description:
-      "Industry experience at Nutanix working on low-level C++ changes for distributed storage systems, with focus on reliability, performance, and testing.",
+      "Industry experience at Nutanix working with low-level C++ changes for distributed storage systems, with focus on performance, reliability, and testing.",
   },
 ];
 
@@ -38,8 +38,15 @@ const research = [
     role: "Student Researcher",
     date: "2026 – Present",
     description:
-      "Working on long-context reasoning for the Apertus LLM through reinforcement learning, verifiable reward signals, QA-based evaluation, and multi-hop reasoning tasks.",
-    tags: ["LLMs", "QA evaluation", "RL", "Long-context reasoning"],
+      "Working on improving long-context reasoning capabilities of the Apertus LLM through reinforcement learning. Designing RL training pipelines with verifiable reward signals, QA-based evaluation, and multi-hop reasoning tasks.",
+    tags: [
+      "LLMs",
+      "Reinforcement learning",
+      "Verifiable rewards",
+      "Long-context reasoning",
+      "PyTorch",
+      "Hugging Face",
+    ],
     links: [
       {
         label: "QA Gym GitHub",
@@ -52,8 +59,14 @@ const research = [
     role: "Research Student",
     date: "2025 – Present",
     description:
-      "Researching robust Markov decision processes with applications in reinforcement learning, uncertainty-aware decision-making, and optimization under distributional shift.",
-    tags: ["Robust MDPs", "RL", "Optimization", "Policy robustness"],
+      "Researching robust Markov decision processes with applications in reinforcement learning, focusing on uncertainty-aware decision-making, optimization under distributional shift, and policy robustness.",
+    tags: [
+      "Robust MDPs",
+      "Reinforcement learning",
+      "Optimization",
+      "Policy robustness",
+      "Theory",
+    ],
     links: [
       {
         label: "Semester Project GitHub",
@@ -70,8 +83,14 @@ const research = [
     role: "Student Researcher",
     date: "2025 – Present",
     description:
-      "Developed ML benchmarking pipelines for reproducible evaluation workflows and systematic comparative analysis across high-dimensional datasets.",
-    tags: ["Benchmarking", "Model evaluation", "ML pipelines", "Reproducibility"],
+      "Developed ML benchmarking pipelines for large-scale model evaluation, reproducible workflows, and systematic comparative analysis of learning methods across high-dimensional datasets.",
+    tags: [
+      "Model evaluation",
+      "Benchmarking",
+      "ML pipelines",
+      "Reproducibility",
+      "Analysis",
+    ],
     links: [
       {
         label: "Project PDF",
@@ -85,8 +104,15 @@ const projects = [
   {
     title: "Red Queen Moderation",
     description:
-      "Offline reinforcement learning framework where an adversarial Evader agent learns text perturbations that fool a DistilBERT hate-speech classifier, followed by adversarial retraining to improve robustness.",
-    tags: ["REINFORCE", "DistilBERT", "NLP", "PyTorch", "RunAI"],
+      "Offline reinforcement learning framework where an adversarial Evader agent learns text perturbations that fool a DistilBERT hate-speech classifier. The classifier is then adversarially retrained to improve robustness.",
+    tags: [
+      "REINFORCE",
+      "DistilBERT",
+      "NLP",
+      "Adversarial training",
+      "PyTorch",
+      "RunAI",
+    ],
     links: [
       {
         label: "Project PDF",
@@ -97,8 +123,14 @@ const projects = [
   {
     title: "Feature Selection & Dimensionality Reduction",
     description:
-      "B.Sc. thesis evaluating filter, wrapper, and embedded feature selection methods, with analysis of classification performance, generalization, and model complexity.",
-    tags: ["ML", "Statistics", "Classification", "Dimensionality reduction"],
+      "B.Sc. thesis systematically evaluating filter, wrapper, and embedded feature selection methods, with analysis of classification performance, generalization, and model complexity.",
+    tags: [
+      "Machine learning",
+      "Statistics",
+      "Classification",
+      "Dimensionality reduction",
+      "Evaluation",
+    ],
     links: [
       {
         label: "Thesis PDF",
@@ -146,25 +178,36 @@ const experience = [
 
 const skills = [
   {
-    title: "Applied ML",
+    title: "RL & optimization",
     items: [
-      "Model evaluation",
-      "Classification",
-      "Benchmarking",
-      "Feature selection",
-      "Dimensionality reduction",
-      "Statistical analysis",
+      "Deep reinforcement learning",
+      "Robust Markov decision processes",
+      "Policy robustness",
+      "Optimization under uncertainty",
+      "Distribution shift",
+      "Sequential decision-making",
     ],
   },
   {
-    title: "LLMs & learning systems",
+    title: "LLMs & reasoning",
     items: [
-      "Large language models",
-      "Deep reinforcement learning",
+      "Long-context reasoning",
+      "Verifiable reward signals",
       "QA-based evaluation",
       "Multi-hop reasoning",
-      "Neural networks",
-      "Markov decision processes",
+      "Hugging Face Transformers",
+      "LLM training pipelines",
+    ],
+  },
+  {
+    title: "Experimentation",
+    items: [
+      "Model evaluation",
+      "Benchmarking",
+      "Reproducible workflows",
+      "Comparative analysis",
+      "Classification metrics",
+      "Research documentation",
     ],
   },
   {
@@ -173,21 +216,12 @@ const skills = [
       "Python",
       "C/C++",
       "PyTorch",
-      "Hugging Face Transformers",
       "Git",
       "Linux",
       "SQL",
-    ],
-  },
-  {
-    title: "Systems & tooling",
-    items: [
-      "Distributed systems exposure",
-      "Remote server development",
       "HPC clusters",
       "SLURM",
       "RunAI",
-      "LaTeX",
     ],
   },
 ];
@@ -215,7 +249,7 @@ export default function Home() {
               <a
                 key={item.href}
                 href={item.href}
-                className="text-sm font-medium text-slate-600 transition hover:text-blue-700"
+                className="text-sm font-medium text-slate-600 transition hover:text-indigo-700"
               >
                 {item.label}
               </a>
@@ -224,7 +258,7 @@ export default function Home() {
 
           <a
             href="/Marko_Stojanovic_CV.pdf"
-            className="rounded-full bg-slate-950 px-4 py-2 text-sm font-semibold text-white transition hover:bg-blue-800"
+            className="rounded-full bg-slate-950 px-4 py-2 text-sm font-semibold text-white transition hover:bg-indigo-800"
           >
             CV
           </a>
@@ -233,8 +267,8 @@ export default function Home() {
 
       <section className="mx-auto grid max-w-6xl gap-12 px-6 pb-20 pt-20 md:grid-cols-[1.1fr_0.9fr] md:pb-28 md:pt-28">
         <div>
-          <p className="mb-5 text-sm font-semibold uppercase tracking-[0.25em] text-blue-700">
-            Applied ML · LLMs · Evaluation · Systems
+          <p className="mb-5 text-sm font-semibold uppercase tracking-[0.25em] text-indigo-700">
+            Reinforcement Learning · LLMs · Reasoning · Evaluation
           </p>
 
           <h1 className="text-5xl font-bold tracking-tight text-slate-950 md:text-7xl">
@@ -243,20 +277,20 @@ export default function Home() {
 
           <p className="mt-6 max-w-3xl text-xl leading-8 text-slate-700">
             EPFL M.Sc. student in Electrical Engineering on the AI & ML track,
-            focused on reinforcement learning, LLM reasoning, robust
-            decision-making, model evaluation, and scalable ML systems.
+            focused on reinforcement learning, large language models, robust
+            decision-making, and scalable ML experimentation.
           </p>
 
           <p className="mt-5 max-w-3xl text-lg leading-8 text-slate-600">
-            I am interested in building reliable machine learning systems that
-            combine model quality, evaluation, retrieval, classification, and
-            LLM-based reasoning.
+            I am interested in research and engineering work that improves how
+            language models reason, learn from structured feedback, and perform
+            reliably on long-horizon tasks.
           </p>
 
           <div className="mt-10 flex flex-wrap gap-4">
             <a
               href="#profile"
-              className="rounded-full bg-slate-950 px-6 py-3 font-semibold text-white transition hover:bg-blue-800"
+              className="rounded-full bg-slate-950 px-6 py-3 font-semibold text-white transition hover:bg-indigo-800"
             >
               View profile
             </a>
@@ -264,13 +298,13 @@ export default function Home() {
               href="https://github.com/MarkoStc"
               target="_blank"
               rel="noreferrer"
-              className="rounded-full border border-slate-300 bg-white px-6 py-3 font-semibold text-slate-900 transition hover:border-blue-700 hover:text-blue-700"
+              className="rounded-full border border-slate-300 bg-white px-6 py-3 font-semibold text-slate-900 transition hover:border-indigo-700 hover:text-indigo-700"
             >
               GitHub
             </a>
             <a
               href="mailto:marko.stojanovic@epfl.ch"
-              className="rounded-full border border-slate-300 bg-white px-6 py-3 font-semibold text-slate-900 transition hover:border-blue-700 hover:text-blue-700"
+              className="rounded-full border border-slate-300 bg-white px-6 py-3 font-semibold text-slate-900 transition hover:border-indigo-700 hover:text-indigo-700"
             >
               Email
             </a>
@@ -292,17 +326,22 @@ export default function Home() {
           <div className="mt-6 space-y-4">
             <MiniStat label="Current" value="EPFL M.Sc. AI & ML track" />
             <MiniStat label="Research" value="Swiss AI · EPFL RAO · Fellay Lab" />
-            <MiniStat label="ML focus" value="LLMs · Evaluation · NLP · Retrieval" />
+            <MiniStat label="Focus" value="RL · LLM reasoning · Evaluation" />
             <MiniStat label="Engineering" value="Python · PyTorch · C++ · Linux" />
           </div>
         </aside>
       </section>
 
-      <Section id="profile" eyebrow="Profile" title="Applied machine learning & engineering">
+      <Section
+        id="profile"
+        eyebrow="Profile"
+        title="RL research, LLM reasoning, and practical implementation"
+      >
         <p className="max-w-3xl text-lg leading-8 text-slate-700">
-          My work connects research experimentation with practical engineering:
-          training and evaluating models, building reproducible ML workflows,
-          analyzing robustness, and contributing to reliable software systems.
+          My work connects reinforcement learning theory, LLM training
+          pipelines, reproducible experimentation, and software engineering. I
+          enjoy building systems that make models more capable, reliable, and
+          easier to evaluate.
         </p>
 
         <div className="mt-8 grid gap-5 md:grid-cols-2">
@@ -323,7 +362,7 @@ export default function Home() {
         <div className="grid gap-6 md:grid-cols-3">
           {research.map((item) => (
             <Card key={item.title}>
-              <p className="text-sm font-medium text-blue-700">{item.date}</p>
+              <p className="text-sm font-medium text-indigo-700">{item.date}</p>
               <h3 className="mt-3 text-2xl font-semibold text-slate-950">
                 {item.title}
               </h3>
@@ -360,7 +399,7 @@ export default function Home() {
           {experience.map((item) => (
             <div
               key={item.role}
-              className="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm transition hover:border-blue-200 hover:shadow-md"
+              className="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm transition hover:border-indigo-200 hover:shadow-md"
             >
               <div className="flex flex-col justify-between gap-2 md:flex-row md:items-start">
                 <div>
@@ -369,7 +408,9 @@ export default function Home() {
                   </h3>
                   <p className="mt-1 text-slate-500">{item.org}</p>
                 </div>
-                <p className="text-sm font-medium text-blue-700">{item.date}</p>
+                <p className="text-sm font-medium text-indigo-700">
+                  {item.date}
+                </p>
               </div>
               <p className="mt-4 max-w-3xl leading-7 text-slate-600">
                 {item.description}
@@ -379,7 +420,7 @@ export default function Home() {
         </div>
       </Section>
 
-      <Section id="skills" eyebrow="Capabilities" title="Industry-oriented skills">
+      <Section id="skills" eyebrow="Capabilities" title="Research-oriented skills">
         <div className="grid gap-6 md:grid-cols-4">
           {skills.map((skill) => (
             <Card key={skill.title}>
@@ -399,7 +440,7 @@ export default function Home() {
       <Section id="education" eyebrow="Education" title="Academic background">
         <div className="grid gap-6 md:grid-cols-2">
           <Card>
-            <p className="text-sm font-medium text-blue-700">2025 – Present</p>
+            <p className="text-sm font-medium text-indigo-700">2025 – Present</p>
             <h3 className="mt-3 text-2xl font-semibold text-slate-950">EPFL</h3>
             <p className="mt-3 text-slate-600">
               M.Sc. Electrical Engineering, AI & ML Track
@@ -408,7 +449,7 @@ export default function Home() {
           </Card>
 
           <Card>
-            <p className="text-sm font-medium text-blue-700">2021 – 2025</p>
+            <p className="text-sm font-medium text-indigo-700">2021 – 2025</p>
             <h3 className="mt-3 text-2xl font-semibold text-slate-950">
               University of Belgrade
             </h3>
@@ -435,28 +476,28 @@ export default function Home() {
 
       <section id="contact" className="mx-auto max-w-6xl px-6 py-20">
         <div className="rounded-3xl border border-slate-200 bg-slate-950 p-8 text-white shadow-xl md:p-10">
-          <p className="text-sm font-semibold uppercase tracking-[0.25em] text-blue-300">
+          <p className="text-sm font-semibold uppercase tracking-[0.25em] text-indigo-300">
             Contact
           </p>
           <h2 className="mt-3 text-3xl font-bold md:text-4xl">
             Let&apos;s connect.
           </h2>
           <p className="mt-4 max-w-2xl leading-7 text-slate-300">
-            I&apos;m interested in industry ML opportunities involving model
-            quality, LLM evaluation, retrieval, classification, RAG-style
-            systems, and scalable ML engineering.
+            I&apos;m interested in research and engineering opportunities around
+            reinforcement learning, LLM reasoning, verifiable rewards, robust
+            decision-making, and scalable ML systems.
           </p>
 
           <div className="mt-8 flex flex-wrap gap-4">
             <a
               href="mailto:marko.stojanovic@epfl.ch"
-              className="rounded-full bg-white px-6 py-3 font-semibold text-slate-950 transition hover:bg-blue-100"
+              className="rounded-full bg-white px-6 py-3 font-semibold text-slate-950 transition hover:bg-indigo-100"
             >
               Email me
             </a>
             <a
               href="/Marko_Stojanovic_CV.pdf"
-              className="rounded-full border border-slate-600 px-6 py-3 font-semibold text-white transition hover:border-blue-300 hover:text-blue-300"
+              className="rounded-full border border-slate-600 px-6 py-3 font-semibold text-white transition hover:border-indigo-300 hover:text-indigo-300"
             >
               Download CV
             </a>
@@ -464,7 +505,7 @@ export default function Home() {
               href="https://github.com/MarkoStc"
               target="_blank"
               rel="noreferrer"
-              className="rounded-full border border-slate-600 px-6 py-3 font-semibold text-white transition hover:border-blue-300 hover:text-blue-300"
+              className="rounded-full border border-slate-600 px-6 py-3 font-semibold text-white transition hover:border-indigo-300 hover:text-indigo-300"
             >
               GitHub
             </a>
@@ -492,7 +533,7 @@ function Section({
 }) {
   return (
     <section id={id} className="mx-auto max-w-6xl scroll-mt-24 px-6 py-14">
-      <p className="mb-3 text-sm font-semibold uppercase tracking-[0.25em] text-blue-700">
+      <p className="mb-3 text-sm font-semibold uppercase tracking-[0.25em] text-indigo-700">
         {eyebrow}
       </p>
       <h2 className="mb-8 text-3xl font-bold tracking-tight text-slate-950 md:text-4xl">
@@ -505,7 +546,7 @@ function Section({
 
 function Card({ children }: { children: ReactNode }) {
   return (
-    <div className="rounded-3xl border border-slate-200 bg-white p-6 shadow-sm transition hover:-translate-y-1 hover:border-blue-200 hover:shadow-md">
+    <div className="rounded-3xl border border-slate-200 bg-white p-6 shadow-sm transition hover:-translate-y-1 hover:border-indigo-200 hover:shadow-md">
       {children}
     </div>
   );
@@ -542,7 +583,7 @@ function LinkList({
           href={link.href}
           target={link.href.startsWith("http") ? "_blank" : undefined}
           rel={link.href.startsWith("http") ? "noreferrer" : undefined}
-          className="text-sm font-semibold text-blue-700 hover:text-blue-900"
+          className="text-sm font-semibold text-indigo-700 hover:text-indigo-900"
         >
           {link.label} →
         </a>
